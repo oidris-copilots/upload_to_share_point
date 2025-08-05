@@ -1,0 +1,4 @@
+azure-functions
+azure-storage-blob
+cryptography
+Office365-REST-Python-Client
